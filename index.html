@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>٢١ يومًا لمجاهدة النفس</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero"><div class="hero-content"><div>
+    <span class="badge">برنامج تطبيقي ٢١ يومًا</span>
+    <h1>٢١ يومًا لمجاهدة النفس</h1>
+    <p class="lead">صفحة تفاعلية تساعدك على متابعة أدائك اليومي، تقييم التزامك، كتابة شعورك، ثم الحصول على شهادة اجتياز باسمك بعد إكمال البرنامج.</p>
+    <p class="ayah">﴿وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا﴾</p>
+    <p class="dua-note">إن وجدت في هذا البرنامج نفعًا، فلا تنسَ أن تدعو في ظهر الغيب لصاحب الفكرة ومن ساهم في نشر الخير.</p>
+  </div><div class="profile-card">
+    <label>اسم المشارك</label><input id="participantName" type="text" placeholder="اكتب اسمك هنا للشهادة" />
+    <div class="progress-title"><span>نسبة الإنجاز الكلية</span><strong id="percentText">0%</strong></div>
+    <div class="progress"><div id="progressBar"></div></div>
+    <div class="stats"><div><strong id="completedDays">0</strong><span>أيام بها إنجاز</span></div><div><strong id="completedTasks">0</strong><span>مهام مكتملة</span></div></div>
+  </div></div></header>
+  <main>
+    <section class="phases"><div class="phase"><h3>الأيام 1–7 | جاهد الغفلة</h3><p>إيقاظ القلب والانتباه للنفس وتقليل المشتتات.</p></div><div class="phase"><h3>الأيام 8–14 | جاهد الهوى</h3><p>تدريب الإرادة والتحكم في العادات والانفعالات.</p></div><div class="phase"><h3>الأيام 15–21 | جاهد للثبات</h3><p>تحويل المجاهدة إلى أسلوب حياة مستمر.</p></div></section>
+    <section class="workspace"><aside class="days-panel"><h2>اختر اليوم</h2><div id="daysGrid" class="days-grid"></div><button id="resetBtn" class="btn outline">إعادة البرنامج</button></aside>
+    <section class="day-card"><div class="day-head"><div><span id="dayBadge" class="small-badge">اليوم 1</span><h2 id="phaseTitle"></h2><p id="phaseDesc"></p></div><div class="today-score"><strong id="todayScore">0/9</strong><span>مهام اليوم</span></div></div><div id="tasksList" class="tasks-list"></div><div class="notes"><div><label>ما الشيء الذي انتصرت فيه على نفسك اليوم؟</label><textarea id="reflection" placeholder="اكتب ملاحظة قصيرة..."></textarea></div><div><label>كيف شعرت بعد تطبيق عادة اليوم؟</label><textarea id="feeling" placeholder="شعرت أنني أكثر هدوءًا / أكثر سيطرة..."></textarea></div></div><div class="nav-buttons"><button id="prevDay" class="btn outline">اليوم السابق</button><button id="nextDay" class="btn">اليوم التالي</button></div></section></section>
+    <section class="result-card"><div><span class="badge amber">النتيجة النهائية</span><h2>نتيجتك الحالية: <span id="scoreLabel"></span></h2><p id="encouragement"></p><label>تعليقك بعد تطبيق البرنامج</label><textarea id="finalComment" placeholder="اكتب ماذا تغيّر فيك؟ ما أصعب شيء؟ وما العادة التي تريد الاستمرار عليها؟"></textarea></div><div class="certificate-box"><h3>شهادة الاجتياز</h3><p>تظهر الشهادة عند إكمال ٢١ يومًا وكتابة الاسم. يمكنك بعدها طباعتها أو حفظها PDF.</p><button id="printCert" class="btn light" disabled>تحميل / طباعة الشهادة</button><small id="certHint">المتطلب: إكمال جميع الأيام بإنجاز واحد على الأقل في كل يوم + كتابة الاسم.</small></div></section>
+    <section id="certificate" class="certificate"><div class="cert-icon">🏆</div><p class="cert-subtitle">شهادة اجتياز</p><h2>برنامج ٢١ يومًا لمجاهدة النفس</h2><p>تُمنح هذه الشهادة إلى</p><div id="certName" class="cert-name">اسم المشارك</div><p class="cert-text">تقديرًا لإتمام برنامج تطبيقي لمدة ٢١ يومًا في مجاهدة النفس، وبناء عادة يومية من الانضباط، والعودة، والثبات، والسعي إلى القرب من الله.</p><div id="certMessage" class="cert-message"></div><div id="certComment" class="cert-comment"></div><div class="cert-stats"><div><strong id="certPercent">0%</strong><span>نسبة الإنجاز</span></div><div><strong id="certScore">-</strong><span>التقييم</span></div><div><strong id="certDate">-</strong><span>تاريخ الإصدار</span></div></div><p class="cert-footer">استمر وداوم عليها، فالمجاهدة ليست مرحلة مؤقتة، بل طريق حياة. كل يوم تعود فيه إلى الله هو بداية جديدة.</p><p class="cert-dua">إن وجدت في هذا البرنامج أثرًا طيبًا، فادعُ في ظهر الغيب لصاحب الفكرة ومن ساهم في نشرها، لعل الله يجعلها صدقة جارية وأثرًا ممتدًا.</p></section>
+  </main><footer>صُممت هذه الصفحة للفائدة والنشر العام. البيانات محفوظة على جهاز المستخدم فقط.</footer><script src="script.js"></script>
+</body></html>
